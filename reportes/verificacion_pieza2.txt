@@ -1,0 +1,152 @@
+
+==============================================================================
+PIEZA 2 — motor_adapter_9_to_12_selftap.step   (modo: autorroscante)
+==============================================================================
+
+-- Sólido
+  [ OK  ] número de sólidos en el STEP                   1                      = 1
+  [ OK  ] sólido válido (BRepCheck)                      True                   True
+  [ OK  ] STEP: caras transformables (rotar)             0 con error            = 0
+  [ OK  ] STEP: corte booleano de prueba                 err 0.0000 %           < 0.01 %
+  [ i ] volumen / masa estimada PETG                   0.650 cm3  /  0.83 g (x4)
+  [ OK  ] STL hermético (watertight)                     True                   True
+  [ OK  ] STL orientación de normales consistente        True                   True
+  [ OK  ] STL volumen vs STEP                            0.6494 cm3 (0.04 %)    < 0.5 %
+  [ OK  ] STL caja envolvente vs STEP                    0.005 mm               < 0.02 mm
+  [ i ] STL triángulos / tamaño                        9356 / 457 kB
+
+-- Disco
+  [ OK  ] Ø exterior (cilindro exterior)                 16.300 mm              = 16.3 mm
+  [ OK  ] Ø exterior >= mínimo teórico                   16.300 mm              >= 16.300 (6.000 + r + 1.2)
+  [ OK  ] centrado en el eje del motor                   +0.000, +0.000         = 0, 0
+  [ OK  ] espesor                                        4.000 mm               = 4.0 mm
+  [AVISO] pad del brazo medido                           NO MEDIDO              requiere pad >= Ø15.3 (Øext - 1)
+
+-- Agujeros detectados en la B-rep
+  [ OK  ] central (pasante + alojamiento del clip)       2                      = 2
+  [ OK  ] motor (radio 4.500)                            4                      = 4
+  [ OK  ] rebajes cilíndricos bajo el avellanado         4                      = 4
+  [ OK  ] brazo (radio 6.000)                            4                      = 4
+  [ OK  ] agujeros no esperados                          0                      = 0
+
+-- Centro: eje y clip del motor
+  [ OK  ] Ø alojamiento (abierto arriba)                 4.400 mm               = 4.4 mm
+  [ OK  ] alojamiento: profundidad desde arriba          2.000 mm               = 2.0 mm (z 2.0 → 4)
+  [ OK  ] Ø pasante central                              2.000 mm               = 2 mm
+  [ OK  ] pasante central: de la cara inferior al alojamiento z 0.00→2.00            0 → 2.0
+  [ OK  ] centro abierto en ambas caras                  sí                     eje pasa
+  [ i ] clip del motor                                 debe caber en Ø4.4 y sobresalir <= 2.0 mm bajo la base del motor
+
+-- Patrón del MOTOR 9 (diagonal) rotado 45°
+  [ OK  ] distancia entre vecinos #1                     6.364 mm               = 6.364 mm
+  [ OK  ] distancia entre vecinos #2                     6.364 mm               = 6.364 mm
+  [ OK  ] distancia entre vecinos #3                     6.364 mm               = 6.364 mm
+  [ OK  ] distancia entre vecinos #4                     6.364 mm               = 6.364 mm
+  [ OK  ] diagonal #1                                    9.000 mm               = 9.000 mm
+  [ OK  ] diagonal #2                                    9.000 mm               = 9.000 mm
+  [ OK  ] ángulo (-0.000,-4.500)                         270.00°                ≡ 0° (mód 90)
+  [ OK  ] Ø agujero (-0.000,-4.500)                      2.200 mm               = 2.2 mm
+  [ OK  ] pasante (-0.000,-4.500)                        sí                     abre en ambas caras
+  [ OK  ] ángulo (+4.500,-0.000)                         360.00°                ≡ 0° (mód 90)
+  [ OK  ] Ø agujero (+4.500,-0.000)                      2.200 mm               = 2.2 mm
+  [ OK  ] pasante (+4.500,-0.000)                        sí                     abre en ambas caras
+  [ OK  ] ángulo (-4.500,+0.000)                         180.00°                ≡ 0° (mód 90)
+  [ OK  ] Ø agujero (-4.500,+0.000)                      2.200 mm               = 2.2 mm
+  [ OK  ] pasante (-4.500,+0.000)                        sí                     abre en ambas caras
+  [ OK  ] ángulo (+0.000,+4.500)                         90.00°                 ≡ 0° (mód 90)
+  [ OK  ] Ø agujero (+0.000,+4.500)                      2.200 mm               = 2.2 mm
+  [ OK  ] pasante (+0.000,+4.500)                        sí                     abre en ambas caras
+
+-- Avellanado (cara inferior, M2 cabeza plana)
+  [ OK  ] ángulo incluido (-0.00,-4.50)                  90.00°                 = 90°
+  [ OK  ] Ø en la base del cono (-0.00,-4.50)            4.200 mm               = 4.20 a z=0.5 (>= cabeza 3.8)
+  [ OK  ] profundidad del cono (-0.00,-4.50)             1.000 mm               = 1.000
+  [ OK  ] rebaje cilíndrico (-0.00,-4.50)                Ø4.200, z 0.00→0.50    Ø4.2, z 0 → 0.5
+  [ OK  ] cabeza Ø3.8 hundida (-0.00,-4.50)              0.700 mm               = 0.700 (nunca sobresale)
+  [ OK  ] ángulo incluido (+4.50,-0.00)                  90.00°                 = 90°
+  [ OK  ] Ø en la base del cono (+4.50,-0.00)            4.200 mm               = 4.20 a z=0.5 (>= cabeza 3.8)
+  [ OK  ] profundidad del cono (+4.50,-0.00)             1.000 mm               = 1.000
+  [ OK  ] rebaje cilíndrico (+4.50,-0.00)                Ø4.200, z 0.00→0.50    Ø4.2, z 0 → 0.5
+  [ OK  ] cabeza Ø3.8 hundida (+4.50,-0.00)              0.700 mm               = 0.700 (nunca sobresale)
+  [ OK  ] ángulo incluido (-4.50,+0.00)                  90.00°                 = 90°
+  [ OK  ] Ø en la base del cono (-4.50,+0.00)            4.200 mm               = 4.20 a z=0.5 (>= cabeza 3.8)
+  [ OK  ] profundidad del cono (-4.50,+0.00)             1.000 mm               = 1.000
+  [ OK  ] rebaje cilíndrico (-4.50,+0.00)                Ø4.200, z 0.00→0.50    Ø4.2, z 0 → 0.5
+  [ OK  ] cabeza Ø3.8 hundida (-4.50,+0.00)              0.700 mm               = 0.700 (nunca sobresale)
+  [ OK  ] ángulo incluido (+0.00,+4.50)                  90.00°                 = 90°
+  [ OK  ] Ø en la base del cono (+0.00,+4.50)            4.200 mm               = 4.20 a z=0.5 (>= cabeza 3.8)
+  [ OK  ] profundidad del cono (+0.00,+4.50)             1.000 mm               = 1.000
+  [ OK  ] rebaje cilíndrico (+0.00,+4.50)                Ø4.200, z 0.00→0.50    Ø4.2, z 0 → 0.5
+  [ OK  ] cabeza Ø3.8 hundida (+0.00,+4.50)              0.700 mm               = 0.700 (nunca sobresale)
+  [ i ] cabeza hundida según el Ø de cabeza            Ø3.8: +0.700  Ø4: +0.600  Ø4.2: +0.500
+  [ i ] Ø de cabeza que entra                          hasta 4.2 mm; más grande queda salida aunque el rebaje sea más hondo
+
+-- Patrón del BRAZO 12 (diagonal), pasantes
+  [ OK  ] distancia entre vecinos #1                     8.485 mm               = 8.485 mm
+  [ OK  ] distancia entre vecinos #2                     8.485 mm               = 8.485 mm
+  [ OK  ] distancia entre vecinos #3                     8.485 mm               = 8.485 mm
+  [ OK  ] distancia entre vecinos #4                     8.485 mm               = 8.485 mm
+  [ OK  ] diagonal #1                                    12.000 mm              = 12.000 mm
+  [ OK  ] diagonal #2                                    12.000 mm              = 12.000 mm
+  [ OK  ] patrón alineado al brazo (|x|=|y|)             0.000 mm               = 0
+  [ OK  ] Ø agujero (-4.24,-4.24)                        1.900 mm               = 1.9 mm
+  [ OK  ] abre abajo, profundidad (-4.24,-4.24)          4.000 mm               = 4 desde Z=0
+  [ OK  ] pasante, abre en ambas caras (-4.24,-4.24)     sí                     atraviesa
+  [ OK  ] Ø agujero (+4.24,-4.24)                        1.900 mm               = 1.9 mm
+  [ OK  ] abre abajo, profundidad (+4.24,-4.24)          4.000 mm               = 4 desde Z=0
+  [ OK  ] pasante, abre en ambas caras (+4.24,-4.24)     sí                     atraviesa
+  [ OK  ] Ø agujero (-4.24,+4.24)                        1.900 mm               = 1.9 mm
+  [ OK  ] abre abajo, profundidad (-4.24,+4.24)          4.000 mm               = 4 desde Z=0
+  [ OK  ] pasante, abre en ambas caras (-4.24,+4.24)     sí                     atraviesa
+  [ OK  ] Ø agujero (+4.24,+4.24)                        1.900 mm               = 1.9 mm
+  [ OK  ] abre abajo, profundidad (+4.24,+4.24)          4.000 mm               = 4 desde Z=0
+  [ OK  ] pasante, abre en ambas caras (+4.24,+4.24)     sí                     atraviesa
+
+-- Separación entre patrones (motor rotado vs brazo)
+  [ i ] si NO se rotara el motor (referencia)          1.500 mm entre centros -> conflicto
+  [ OK  ] distancia mínima motor-brazo (centros)         4.250 mm               = 4.250 mm
+
+-- Paredes mínimas (BRepExtrema a caras no adyacentes)
+  [ OK  ] pared central (+0.00,+0.00)                    1.200 mm               >= 1.2 (vs cylinder)
+  [ OK  ] pared motor   (-0.00,-4.50)                    1.200 mm               >= 1.2 (vs cylinder)
+  [ OK  ] pared motor   (+4.50,-0.00)                    1.200 mm               >= 1.2 (vs cylinder)
+  [ OK  ] pared motor   (-4.50,+0.00)                    1.200 mm               >= 1.2 (vs cylinder)
+  [ OK  ] pared motor   (+0.00,+4.50)                    1.200 mm               >= 1.2 (vs cylinder)
+  [ OK  ] pared brazo   (-4.24,-4.24)                    1.200 mm               >= 1.2 (vs cylinder)
+  [AVISO] pared en 1ª capa (chaflán) brazo   (-4.24,-4.24) 0.800 mm               >= 1.2 (compensar_chaflan=False)
+  [ OK  ] pared brazo   (+4.24,-4.24)                    1.200 mm               >= 1.2 (vs cylinder)
+  [AVISO] pared en 1ª capa (chaflán) brazo   (+4.24,-4.24) 0.800 mm               >= 1.2 (compensar_chaflan=False)
+  [ OK  ] pared brazo   (-4.24,+4.24)                    1.200 mm               >= 1.2 (vs cylinder)
+  [AVISO] pared en 1ª capa (chaflán) brazo   (-4.24,+4.24) 0.800 mm               >= 1.2 (compensar_chaflan=False)
+  [ OK  ] pared brazo   (+4.24,+4.24)                    1.200 mm               >= 1.2 (vs cylinder)
+  [AVISO] pared en 1ª capa (chaflán) brazo   (+4.24,+4.24) 0.800 mm               >= 1.2 (compensar_chaflan=False)
+  [ i ] pared mínima (fuera de tapa y chaflán)         1.200 mm
+
+-- Avellanado del motor ↔ agujero del brazo
+  [ OK  ] agujero del motor ↔ brazo (-0.00,-4.50)        2.200 mm               >= 1.2
+  [ OK  ] avellanado ↔ brazo, mínimo pedido (-0.00,-4.50) 1.200 mm               >= 1.2 (= 1.200)
+  [ OK  ] avellanado ↔ brazo vs pared_min (-0.00,-4.50)  1.200 mm               >= 1.2
+  [ OK  ] agujero del motor ↔ brazo (+4.50,-0.00)        2.200 mm               >= 1.2
+  [ OK  ] avellanado ↔ brazo, mínimo pedido (+4.50,-0.00) 1.200 mm               >= 1.2 (= 1.200)
+  [ OK  ] avellanado ↔ brazo vs pared_min (+4.50,-0.00)  1.200 mm               >= 1.2
+  [ OK  ] agujero del motor ↔ brazo (-4.50,+0.00)        2.200 mm               >= 1.2
+  [ OK  ] avellanado ↔ brazo, mínimo pedido (-4.50,+0.00) 1.200 mm               >= 1.2 (= 1.200)
+  [ OK  ] avellanado ↔ brazo vs pared_min (-4.50,+0.00)  1.200 mm               >= 1.2
+  [ OK  ] agujero del motor ↔ brazo (+0.00,+4.50)        2.200 mm               >= 1.2
+  [ OK  ] avellanado ↔ brazo, mínimo pedido (+0.00,+4.50) 1.200 mm               >= 1.2 (= 1.200)
+  [ OK  ] avellanado ↔ brazo vs pared_min (+0.00,+4.50)  1.200 mm               >= 1.2
+
+-- Cara superior: apoyo del motor
+  [ OK  ] nada sobresale de la cara superior             4.000 mm               = 4.0
+  [ OK  ] apoyo continuo hasta r=8.10 (campana o borde del disco) 1448/1448 puntos       todos con material
+
+-- Rebaje para el cable
+  [ i ] rebaje                                         no hace falta: el disco (Ø16.3) queda dentro de la campana (Ø19.9); el cable baja por fuera del disco
+
+-- Tornillería calculada
+  [ OK  ] motor: M2 cabeza plana                         M2x5 -> 1.70 mm dentro <= 2.5 mm en el motor
+  [ OK  ] brazo: M2 allen desde abajo                    M2x6 -> 3.00 mm de rosca 2.0 … 3.5 (punta >= 0.5 bajo la cara superior)
+
+  >>> APROBADA: 0 falla(s), 5 aviso(s)
+
+TODAS LAS VERIFICACIONES PASARON

@@ -1,0 +1,318 @@
+
+==============================================================================
+PIEZA 1 — fc_adapter_20_to_25p5_insert.step   (modo: inserto)
+==============================================================================
+
+-- Sólido
+  [ OK  ] número de sólidos en el STEP                   1                      = 1
+  [ OK  ] sólido válido (BRepCheck)                      True                   True
+  [ OK  ] STEP: caras transformables (rotar)             0 con error            = 0
+  [ OK  ] STEP: corte booleano de prueba                 err 0.0000 %           < 0.01 %
+  [ i ] volumen / masa estimada PETG                   1.685 cm3  /  2.14 g
+  [ OK  ] STL hermético (watertight)                     True                   True
+  [ OK  ] STL orientación de normales consistente        True                   True
+  [ OK  ] STL volumen vs STEP                            1.6846 cm3 (0.01 %)    < 0.5 %
+  [ OK  ] STL caja envolvente vs STEP                    0.000 mm               < 0.02 mm
+  [ i ] STL triángulos / tamaño                        9248 / 452 kB
+
+-- Contorno y alturas
+  [ i ] caja envolvente                                31.100 x 31.100 x 7.000 mm
+  [ OK  ] centrado en el origen (X,Y)                    +0.000, +0.000         = 0, 0
+  [ OK  ] dentro del contorno de la AIO                  31.100 mm              <= 33.0 mm
+  [ OK  ] contorno ideal ~31x31                          31.100 mm              <= 31.0 mm (+0.2)
+  [ OK  ] margen al borde de la AIO (por lado)           0.950 mm               >= 0.5 mm
+  [ OK  ] altura total                                   7.000 mm               = 7.0 mm
+  [ i ] niveles de caras superiores (Z)                4, 6, 7
+
+-- Agujeros detectados en la B-rep
+  [ OK  ] agujeros que abren abajo (20x20)               4                      = 4
+  [ OK  ] agujeros que abren arriba (25.5)               4                      = 4
+  [ OK  ] agujeros pasantes o no esperados               0                      = 0
+  [ OK  ] agujero (+10.00,-10.00) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (-10.00,-10.00) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (+10.00,+10.00) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (-10.00,+10.00) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (+12.75,+12.75) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (+12.75,-12.75) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (-12.75,+12.75) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (-12.75,-12.75) cilindro completo      360.0 deg              = 360
+
+-- Patrón FRAME 20x20 (abajo)
+  [ OK  ] distancia entre vecinos #1                     20.000 mm              = 20.0 mm
+  [ OK  ] distancia entre vecinos #2                     20.000 mm              = 20.0 mm
+  [ OK  ] distancia entre vecinos #3                     20.000 mm              = 20.0 mm
+  [ OK  ] distancia entre vecinos #4                     20.000 mm              = 20.0 mm
+  [ OK  ] diagonal #1                                    28.284 mm              = 28.284 mm
+  [ OK  ] diagonal #2                                    28.284 mm              = 28.284 mm
+  [ OK  ] centro del patrón                              +0.000, +0.000         = 0, 0
+  [ OK  ] patrón alineado a ejes (|x|=|y|)               0.000 mm               = 0
+  [ OK  ] Ø agujero (+10.00,-10.00)                      3.200 mm               = 3.2 mm
+  [ OK  ] profundidad (+10.00,-10.00)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (+10.00,-10.00)          sí                     fondo con material
+  [ OK  ] Ø agujero (-10.00,-10.00)                      3.200 mm               = 3.2 mm
+  [ OK  ] profundidad (-10.00,-10.00)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (-10.00,-10.00)          sí                     fondo con material
+  [ OK  ] Ø agujero (+10.00,+10.00)                      3.200 mm               = 3.2 mm
+  [ OK  ] profundidad (+10.00,+10.00)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (+10.00,+10.00)          sí                     fondo con material
+  [ OK  ] Ø agujero (-10.00,+10.00)                      3.200 mm               = 3.2 mm
+  [ OK  ] profundidad (-10.00,+10.00)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (-10.00,+10.00)          sí                     fondo con material
+
+-- Patrón AIO 25.5 (arriba)
+  [ OK  ] distancia entre vecinos #1                     25.500 mm              = 25.5 mm
+  [ OK  ] distancia entre vecinos #2                     25.500 mm              = 25.5 mm
+  [ OK  ] distancia entre vecinos #3                     25.500 mm              = 25.5 mm
+  [ OK  ] distancia entre vecinos #4                     25.500 mm              = 25.5 mm
+  [ OK  ] diagonal #1                                    36.062 mm              = 36.062 mm
+  [ OK  ] diagonal #2                                    36.062 mm              = 36.062 mm
+  [ OK  ] centro del patrón                              +0.000, +0.000         = 0, 0
+  [ OK  ] patrón alineado a ejes (|x|=|y|)               0.000 mm               = 0
+  [ OK  ] Ø agujero (+12.75,+12.75)                      3.200 mm               = 3.2 mm
+  [ OK  ] profundidad (+12.75,+12.75)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (+12.75,+12.75)          sí                     fondo con material
+  [ OK  ] Ø agujero (+12.75,-12.75)                      3.200 mm               = 3.2 mm
+  [ OK  ] profundidad (+12.75,-12.75)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (+12.75,-12.75)          sí                     fondo con material
+  [ OK  ] Ø agujero (-12.75,+12.75)                      3.200 mm               = 3.2 mm
+  [ OK  ] profundidad (-12.75,+12.75)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (-12.75,+12.75)          sí                     fondo con material
+  [ OK  ] Ø agujero (-12.75,-12.75)                      3.200 mm               = 3.2 mm
+  [ OK  ] profundidad (-12.75,-12.75)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (-12.75,-12.75)          sí                     fondo con material
+
+-- Pares de agujeros por esquina (misma diagonal)
+  [ OK  ] esq (+,-) distancia XY entre centros           3.889 mm               = 3.889 mm
+  [ OK  ] esq (+,-) material en Z entre fondos           1.000 mm               >= 1.0 mm
+  [ OK  ] esq (+,-) distancia 3D mínima entre vacíos     1.214 mm               >= 1.2 mm
+  [ OK  ] esq (-,-) distancia XY entre centros           3.889 mm               = 3.889 mm
+  [ OK  ] esq (-,-) material en Z entre fondos           1.000 mm               >= 1.0 mm
+  [ OK  ] esq (-,-) distancia 3D mínima entre vacíos     1.214 mm               >= 1.2 mm
+  [ OK  ] esq (+,+) distancia XY entre centros           3.889 mm               = 3.889 mm
+  [ OK  ] esq (+,+) material en Z entre fondos           1.000 mm               >= 1.0 mm
+  [ OK  ] esq (+,+) distancia 3D mínima entre vacíos     1.214 mm               >= 1.2 mm
+  [ OK  ] esq (-,+) distancia XY entre centros           3.889 mm               = 3.889 mm
+  [ OK  ] esq (-,+) material en Z entre fondos           1.000 mm               >= 1.0 mm
+  [ OK  ] esq (-,+) distancia 3D mínima entre vacíos     1.214 mm               >= 1.2 mm
+
+-- Paredes mínimas (BRepExtrema, cara del agujero -> caras no adyacentes)
+  [ OK  ] tapa del fondo encontrada abajo  (+10.00,-10.00) sí                     
+  [ OK  ] pared lateral abajo  (+10.00,-10.00)           1.200 mm               >= 1.2 mm (vs cone)
+  [ OK  ] fondo -> superficie más cercana abajo  (+10.00,-10.00) 1.600 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo abajo  (+10.00,-10.00) 3.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada abajo  (-10.00,-10.00) sí                     
+  [ OK  ] pared lateral abajo  (-10.00,-10.00)           1.200 mm               >= 1.2 mm (vs cone)
+  [ OK  ] fondo -> superficie más cercana abajo  (-10.00,-10.00) 1.600 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo abajo  (-10.00,-10.00) 3.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada abajo  (+10.00,+10.00) sí                     
+  [ OK  ] pared lateral abajo  (+10.00,+10.00)           1.200 mm               >= 1.2 mm (vs plane)
+  [ OK  ] fondo -> superficie más cercana abajo  (+10.00,+10.00) 1.600 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo abajo  (+10.00,+10.00) 3.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada abajo  (-10.00,+10.00) sí                     
+  [ OK  ] pared lateral abajo  (-10.00,+10.00)           1.200 mm               >= 1.2 mm (vs cone)
+  [ OK  ] fondo -> superficie más cercana abajo  (-10.00,+10.00) 1.600 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo abajo  (-10.00,+10.00) 3.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada arriba (+12.75,+12.75) sí                     
+  [ OK  ] pared lateral arriba (+12.75,+12.75)           1.200 mm               >= 1.2 mm (vs plane)
+  [ OK  ] fondo -> superficie más cercana arriba (+12.75,+12.75) 1.200 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo arriba (+12.75,+12.75) 4.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada arriba (+12.75,-12.75) sí                     
+  [ OK  ] pared lateral arriba (+12.75,-12.75)           1.200 mm               >= 1.2 mm (vs plane)
+  [ OK  ] fondo -> superficie más cercana arriba (+12.75,-12.75) 1.200 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo arriba (+12.75,-12.75) 4.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada arriba (-12.75,+12.75) sí                     
+  [ OK  ] pared lateral arriba (-12.75,+12.75)           1.200 mm               >= 1.2 mm (vs plane)
+  [ OK  ] fondo -> superficie más cercana arriba (-12.75,+12.75) 1.200 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo arriba (-12.75,+12.75) 4.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada arriba (-12.75,-12.75) sí                     
+  [ OK  ] pared lateral arriba (-12.75,-12.75)           1.200 mm               >= 1.2 mm (vs cylinder)
+  [ OK  ] fondo -> superficie más cercana arriba (-12.75,-12.75) 1.200 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo arriba (-12.75,-12.75) 4.000 mm               >= 1.0 mm
+  [ i ] pared mínima global                            1.200 mm
+
+-- Apoyo de la AIO (cara superior)
+  [ OK  ] caras de apoyo en Z máx.                       4                      = 4 (solo pads)
+  [ OK  ] pad (+12.75,+12.75) centrado en agujero AIO    0.000 mm               = 0
+  [ OK  ] pad (+12.75,+12.75) diámetro                   5.600 mm               ~5.5 (>= Øag+2·pared)
+  [ OK  ] pad (+12.75,+12.75) pared                      1.200 mm               >= 1.2 mm
+  [ OK  ] pad (+12.75,-12.75) centrado en agujero AIO    0.000 mm               = 0
+  [ OK  ] pad (+12.75,-12.75) diámetro                   5.600 mm               ~5.5 (>= Øag+2·pared)
+  [ OK  ] pad (+12.75,-12.75) pared                      1.200 mm               >= 1.2 mm
+  [ OK  ] pad (-12.75,+12.75) centrado en agujero AIO    0.000 mm               = 0
+  [ OK  ] pad (-12.75,+12.75) diámetro                   5.600 mm               ~5.5 (>= Øag+2·pared)
+  [ OK  ] pad (-12.75,+12.75) pared                      1.200 mm               >= 1.2 mm
+  [ OK  ] pad (-12.75,-12.75) centrado en agujero AIO    0.000 mm               = 0
+  [ OK  ] pad (-12.75,-12.75) diámetro                   5.600 mm               ~5.5 (>= Øag+2·pared)
+  [ OK  ] pad (-12.75,-12.75) pared                      1.200 mm               >= 1.2 mm
+  [ OK  ] despeje pads -> resto del bloque               1.000 mm               = 1.0 mm
+  [ i ] despeje bajo PCB (+ gomita ~1 mm)              2.000 mm
+
+-- Marco y centro abierto
+  [ OK  ] alto del marco (en x=eje, y=0)                 4.000 mm               = 4.0 mm (>= 3)
+  [ OK  ] ancho del marco (a media altura)               2.500 mm               = 2.5 mm
+  [ OK  ] ventana central libre                          17.500 x 17.500 mm     centro abierto
+  [ OK  ] eje central sin material (0,0,z)               libre                  libre
+  [ OK  ] chaflán inferior (en el marco, Z=0)            0.400 mm               = 0.4 mm
+  [ OK  ] chaflán inferior (contorno exterior)           0.400 mm               = 0.4 mm
+
+  >>> APROBADA: 0 falla(s), 0 aviso(s)
+
+==============================================================================
+PIEZA 1 — fc_adapter_20_to_25p5_selftap.step   (modo: autorroscante)
+==============================================================================
+
+-- Sólido
+  [ OK  ] número de sólidos en el STEP                   1                      = 1
+  [ OK  ] sólido válido (BRepCheck)                      True                   True
+  [ OK  ] STEP: caras transformables (rotar)             0 con error            = 0
+  [ OK  ] STEP: corte booleano de prueba                 err 0.0000 %           < 0.01 %
+  [ i ] volumen / masa estimada PETG                   1.693 cm3  /  2.15 g
+  [ OK  ] STL hermético (watertight)                     True                   True
+  [ OK  ] STL orientación de normales consistente        True                   True
+  [ OK  ] STL volumen vs STEP                            1.6925 cm3 (0.01 %)    < 0.5 %
+  [ OK  ] STL caja envolvente vs STEP                    0.000 mm               < 0.02 mm
+  [ i ] STL triángulos / tamaño                        9302 / 454 kB
+
+-- Contorno y alturas
+  [ i ] caja envolvente                                31.000 x 31.000 x 7.000 mm
+  [ OK  ] centrado en el origen (X,Y)                    +0.000, +0.000         = 0, 0
+  [ OK  ] dentro del contorno de la AIO                  31.000 mm              <= 33.0 mm
+  [ OK  ] contorno ideal ~31x31                          31.000 mm              <= 31.0 mm (+0.2)
+  [ OK  ] margen al borde de la AIO (por lado)           1.000 mm               >= 0.5 mm
+  [ OK  ] altura total                                   7.000 mm               = 7.0 mm
+  [ i ] niveles de caras superiores (Z)                4, 6, 7
+
+-- Agujeros detectados en la B-rep
+  [ OK  ] agujeros que abren abajo (20x20)               4                      = 4
+  [ OK  ] agujeros que abren arriba (25.5)               4                      = 4
+  [ OK  ] agujeros pasantes o no esperados               0                      = 0
+  [ OK  ] agujero (+10.00,-10.00) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (-10.00,-10.00) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (+10.00,+10.00) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (-10.00,+10.00) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (+12.75,+12.75) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (+12.75,-12.75) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (-12.75,+12.75) cilindro completo      360.0 deg              = 360
+  [ OK  ] agujero (-12.75,-12.75) cilindro completo      360.0 deg              = 360
+
+-- Patrón FRAME 20x20 (abajo)
+  [ OK  ] distancia entre vecinos #1                     20.000 mm              = 20.0 mm
+  [ OK  ] distancia entre vecinos #2                     20.000 mm              = 20.0 mm
+  [ OK  ] distancia entre vecinos #3                     20.000 mm              = 20.0 mm
+  [ OK  ] distancia entre vecinos #4                     20.000 mm              = 20.0 mm
+  [ OK  ] diagonal #1                                    28.284 mm              = 28.284 mm
+  [ OK  ] diagonal #2                                    28.284 mm              = 28.284 mm
+  [ OK  ] centro del patrón                              +0.000, +0.000         = 0, 0
+  [ OK  ] patrón alineado a ejes (|x|=|y|)               0.000 mm               = 0
+  [ OK  ] Ø agujero (+10.00,-10.00)                      1.750 mm               = 1.75 mm
+  [ OK  ] profundidad (+10.00,-10.00)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (+10.00,-10.00)          sí                     fondo con material
+  [ OK  ] Ø agujero (-10.00,-10.00)                      1.750 mm               = 1.75 mm
+  [ OK  ] profundidad (-10.00,-10.00)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (-10.00,-10.00)          sí                     fondo con material
+  [ OK  ] Ø agujero (+10.00,+10.00)                      1.750 mm               = 1.75 mm
+  [ OK  ] profundidad (+10.00,+10.00)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (+10.00,+10.00)          sí                     fondo con material
+  [ OK  ] Ø agujero (-10.00,+10.00)                      1.750 mm               = 1.75 mm
+  [ OK  ] profundidad (-10.00,+10.00)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (-10.00,+10.00)          sí                     fondo con material
+
+-- Patrón AIO 25.5 (arriba)
+  [ OK  ] distancia entre vecinos #1                     25.500 mm              = 25.5 mm
+  [ OK  ] distancia entre vecinos #2                     25.500 mm              = 25.5 mm
+  [ OK  ] distancia entre vecinos #3                     25.500 mm              = 25.5 mm
+  [ OK  ] distancia entre vecinos #4                     25.500 mm              = 25.5 mm
+  [ OK  ] diagonal #1                                    36.062 mm              = 36.062 mm
+  [ OK  ] diagonal #2                                    36.062 mm              = 36.062 mm
+  [ OK  ] centro del patrón                              +0.000, +0.000         = 0, 0
+  [ OK  ] patrón alineado a ejes (|x|=|y|)               0.000 mm               = 0
+  [ OK  ] Ø agujero (+12.75,+12.75)                      1.750 mm               = 1.75 mm
+  [ OK  ] profundidad (+12.75,+12.75)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (+12.75,+12.75)          sí                     fondo con material
+  [ OK  ] Ø agujero (+12.75,-12.75)                      1.750 mm               = 1.75 mm
+  [ OK  ] profundidad (+12.75,-12.75)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (+12.75,-12.75)          sí                     fondo con material
+  [ OK  ] Ø agujero (-12.75,+12.75)                      1.750 mm               = 1.75 mm
+  [ OK  ] profundidad (-12.75,+12.75)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (-12.75,+12.75)          sí                     fondo con material
+  [ OK  ] Ø agujero (-12.75,-12.75)                      1.750 mm               = 1.75 mm
+  [ OK  ] profundidad (-12.75,-12.75)                    3.000 mm               = 3.0 mm
+  [ OK  ] ciego (fondo cerrado) (-12.75,-12.75)          sí                     fondo con material
+
+-- Pares de agujeros por esquina (misma diagonal)
+  [ OK  ] esq (+,-) distancia XY entre centros           3.889 mm               = 3.889 mm
+  [ OK  ] esq (+,-) material en Z entre fondos           1.000 mm               >= 1.0 mm
+  [ OK  ] esq (+,-) distancia 3D mínima entre vacíos     2.361 mm               >= 1.2 mm
+  [ OK  ] esq (-,-) distancia XY entre centros           3.889 mm               = 3.889 mm
+  [ OK  ] esq (-,-) material en Z entre fondos           1.000 mm               >= 1.0 mm
+  [ OK  ] esq (-,-) distancia 3D mínima entre vacíos     2.361 mm               >= 1.2 mm
+  [ OK  ] esq (+,+) distancia XY entre centros           3.889 mm               = 3.889 mm
+  [ OK  ] esq (+,+) material en Z entre fondos           1.000 mm               >= 1.0 mm
+  [ OK  ] esq (+,+) distancia 3D mínima entre vacíos     2.361 mm               >= 1.2 mm
+  [ OK  ] esq (-,+) distancia XY entre centros           3.889 mm               = 3.889 mm
+  [ OK  ] esq (-,+) material en Z entre fondos           1.000 mm               >= 1.0 mm
+  [ OK  ] esq (-,+) distancia 3D mínima entre vacíos     2.361 mm               >= 1.2 mm
+
+-- Paredes mínimas (BRepExtrema, cara del agujero -> caras no adyacentes)
+  [ OK  ] tapa del fondo encontrada abajo  (+10.00,-10.00) sí                     
+  [ OK  ] pared lateral abajo  (+10.00,-10.00)           1.475 mm               >= 1.2 mm (vs plane)
+  [ OK  ] fondo -> superficie más cercana abajo  (+10.00,-10.00) 1.875 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo abajo  (+10.00,-10.00) 3.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada abajo  (-10.00,-10.00) sí                     
+  [ OK  ] pared lateral abajo  (-10.00,-10.00)           1.475 mm               >= 1.2 mm (vs cone)
+  [ OK  ] fondo -> superficie más cercana abajo  (-10.00,-10.00) 1.875 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo abajo  (-10.00,-10.00) 3.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada abajo  (+10.00,+10.00) sí                     
+  [ OK  ] pared lateral abajo  (+10.00,+10.00)           1.475 mm               >= 1.2 mm (vs plane)
+  [ OK  ] fondo -> superficie más cercana abajo  (+10.00,+10.00) 1.875 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo abajo  (+10.00,+10.00) 3.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada abajo  (-10.00,+10.00) sí                     
+  [ OK  ] pared lateral abajo  (-10.00,+10.00)           1.475 mm               >= 1.2 mm (vs plane)
+  [ OK  ] fondo -> superficie más cercana abajo  (-10.00,+10.00) 1.875 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo abajo  (-10.00,+10.00) 3.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada arriba (+12.75,+12.75) sí                     
+  [ OK  ] pared lateral arriba (+12.75,+12.75)           1.875 mm               >= 1.2 mm (vs plane)
+  [ OK  ] fondo -> superficie más cercana arriba (+12.75,+12.75) 1.875 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo arriba (+12.75,+12.75) 4.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada arriba (+12.75,-12.75) sí                     
+  [ OK  ] pared lateral arriba (+12.75,-12.75)           1.875 mm               >= 1.2 mm (vs plane)
+  [ OK  ] fondo -> superficie más cercana arriba (+12.75,-12.75) 1.875 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo arriba (+12.75,-12.75) 4.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada arriba (-12.75,+12.75) sí                     
+  [ OK  ] pared lateral arriba (-12.75,+12.75)           1.875 mm               >= 1.2 mm (vs plane)
+  [ OK  ] fondo -> superficie más cercana arriba (-12.75,+12.75) 1.875 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo arriba (-12.75,+12.75) 4.000 mm               >= 1.0 mm
+  [ OK  ] tapa del fondo encontrada arriba (-12.75,-12.75) sí                     
+  [ OK  ] pared lateral arriba (-12.75,-12.75)           1.875 mm               >= 1.2 mm (vs cylinder)
+  [ OK  ] fondo -> superficie más cercana arriba (-12.75,-12.75) 1.875 mm               >= 1.2 mm
+  [ OK  ] material en el eje tras el fondo arriba (-12.75,-12.75) 4.000 mm               >= 1.0 mm
+  [ i ] pared mínima global                            1.475 mm
+
+-- Apoyo de la AIO (cara superior)
+  [ OK  ] caras de apoyo en Z máx.                       4                      = 4 (solo pads)
+  [ OK  ] pad (+12.75,+12.75) centrado en agujero AIO    0.000 mm               = 0
+  [ OK  ] pad (+12.75,+12.75) diámetro                   5.500 mm               ~5.5 (>= Øag+2·pared)
+  [ OK  ] pad (+12.75,+12.75) pared                      1.875 mm               >= 1.2 mm
+  [ OK  ] pad (+12.75,-12.75) centrado en agujero AIO    0.000 mm               = 0
+  [ OK  ] pad (+12.75,-12.75) diámetro                   5.500 mm               ~5.5 (>= Øag+2·pared)
+  [ OK  ] pad (+12.75,-12.75) pared                      1.875 mm               >= 1.2 mm
+  [ OK  ] pad (-12.75,+12.75) centrado en agujero AIO    0.000 mm               = 0
+  [ OK  ] pad (-12.75,+12.75) diámetro                   5.500 mm               ~5.5 (>= Øag+2·pared)
+  [ OK  ] pad (-12.75,+12.75) pared                      1.875 mm               >= 1.2 mm
+  [ OK  ] pad (-12.75,-12.75) centrado en agujero AIO    0.000 mm               = 0
+  [ OK  ] pad (-12.75,-12.75) diámetro                   5.500 mm               ~5.5 (>= Øag+2·pared)
+  [ OK  ] pad (-12.75,-12.75) pared                      1.875 mm               >= 1.2 mm
+  [ OK  ] despeje pads -> resto del bloque               1.000 mm               = 1.0 mm
+  [ i ] despeje bajo PCB (+ gomita ~1 mm)              2.000 mm
+
+-- Marco y centro abierto
+  [ OK  ] alto del marco (en x=eje, y=0)                 4.000 mm               = 4.0 mm (>= 3)
+  [ OK  ] ancho del marco (a media altura)               2.500 mm               = 2.5 mm
+  [ OK  ] ventana central libre                          17.500 x 17.500 mm     centro abierto
+  [ OK  ] eje central sin material (0,0,z)               libre                  libre
+  [ OK  ] chaflán inferior (en el marco, Z=0)            0.400 mm               = 0.4 mm
+  [ OK  ] chaflán inferior (contorno exterior)           0.400 mm               = 0.4 mm
+
+  >>> APROBADA: 0 falla(s), 0 aviso(s)
+
+TODAS LAS VERIFICACIONES PASARON
